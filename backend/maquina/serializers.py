@@ -14,6 +14,8 @@ class EquipoSerializer(serializers.ModelSerializer):
             "ubicacion",
             "imagen"
         ]
+        # El formulario de Vanessa no envía "estado"; el de Julian sí.
+        extra_kwargs = {"estado": {"required": False}}
 
 
 

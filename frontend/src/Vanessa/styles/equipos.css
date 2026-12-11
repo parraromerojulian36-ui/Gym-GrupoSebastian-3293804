@@ -1,0 +1,106 @@
+
+    :root {
+    --color-principal: #0c593d;
+    --color-peligro: #dc2626;
+    --color-exito: #287143;
+    --color-fondo: #000000;
+    --color-tarjeta: #ffffff;
+    --color-texto: #000000;
+    --color-borde: #022045;
+    }
+
+    .gym-contenedor {
+    max-width: 720px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: var(--color-texto);
+    }
+
+    .tarjeta-crud {
+    background: var(--color-tarjeta);
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .tarjeta-crud h1,
+    .tarjeta-crud h2 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    }
+
+    .campo-form {
+    margin-bottom: 0.9rem;
+    }
+
+    .campo-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    }
+
+    .campo-form input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 50px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    }
+
+    .btn-primario {
+    background: var(--color-principal);
+    color: #ffffff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    }
+
+    .btn-peligro {
+    background: var(--color-peligro);
+    color: #ffffff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    }
+
+    .lista-equipos {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    }
+
+    .item-equipo {
+    border-bottom: 1px solid var(--color-borde);
+    padding: 0.75rem 0;
+    }
+
+    .item-equipo:last-child {
+    border-bottom: none;
+    }
+
+    .alerta-ok {
+    margin-top: 0.75rem;
+    padding: 0.6rem 0.9rem;
+    border-radius: 6px;
+    background: #dcfce7;
+    color: var(--color-exito);
+    font-weight: 600;
+    }
+
+    .alerta-error {
+    margin-top: 0.75rem;
+    padding: 0.6rem 0.9rem;
+    border-radius: 6px;
+    background: #fee2e2;
+    color: var(--color-peligro);
+    font-weight: 600;
+    }

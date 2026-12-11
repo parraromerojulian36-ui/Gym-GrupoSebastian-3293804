@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import './App.css'
+// Los estilos (App.css) se cargan desde src/App.jsx
 import DiseñoHome from './contents/home.jsx'
 import Inicio from './contents/inicio.jsx'
 import Equipos from './contents/Equipos.jsx'
